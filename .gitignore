@@ -1,0 +1,15 @@
+# Credenciales y configuración que no viaja entre equipos
+.env
+.env.*
+*.local.lua
+*.local.zsh
+*.pem
+*.key
+
+# Estado local de Neovim; no excluir lazy-lock.json
+/nvim/session/
+/nvim/sessions/
+/nvim/copilotchat_history/
+*.swp
+*.swo
+.DS_Store
